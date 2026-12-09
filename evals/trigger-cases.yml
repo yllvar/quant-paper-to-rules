@@ -1,0 +1,6 @@
+should:
+  - "Here is a paper abstract. How would I actually backtest this?"
+  - "Turn this thread into exact rules and a replication plan"
+should_not:
+  - "I have my own idea about gold seasonality, spec it out"  # -> strategy-spec
+  - "Run the backtest for these rules now"  # -> honest-backtest
